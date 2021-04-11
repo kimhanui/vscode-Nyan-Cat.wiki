@@ -16,3 +16,6 @@ The reason (maybe)is...
 
 
 ![image](https://user-images.githubusercontent.com/30483337/114303574-cb22d280-9b09-11eb-8c10-eba62021f1ec.png)
+
+WSL2에서 home dir   
+![image](https://user-images.githubusercontent.com/30483337/114306044-82711680-9b15-11eb-84f0-bbd9de5a1d6b.png)
