@@ -8,3 +8,6 @@ https://stackoverflow.com/questions/19902828/why-does-enoent-mean-no-such-file-o
 
 
 ![image](https://user-images.githubusercontent.com/30483337/114302270-403ed980-9b03-11eb-807c-1f2dfa1366a2.png)
+
+## In my case: WSL2 
+> C:\Users\김하늬\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\code\electron-browser\workbench\workbench.html
