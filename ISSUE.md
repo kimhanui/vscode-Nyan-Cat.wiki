@@ -36,10 +36,12 @@ vscode extension의 소스 파일은 OS마다 조금씩 다른 경로에 저장�
 ![image](https://user-images.githubusercontent.com/30483337/114404767-faf0d980-9be0-11eb-80d4-95c715837949.png)    
 성공적으로 반영된 리눅스 쪽 vscode 창  
 
-여기서 알 수 있는 점은  패널 등 UI에 관한 extension은 윈도우에 설치하는 것이 아닌,   
-UI에 관한 것이든 아니든 설치하겠다고 선택한 OS에 따라 extension 소스가 추가되고 그 소스를 기반으로 extension이 적용된다는 것이다. (extension 설치할 때 로컬에 설치할건지 WSL2에 설치할건지 선택하게 나온다. 다 그런건 아님)
-
-> ![image](https://user-images.githubusercontent.com/30483337/114405334-8d917880-9be1-11eb-9ab3-0e0e9e2ef47d.png)  
+여기서 알 수 있는 점은
+1. 패널 등 UI에 관한 extension은 윈도우에 설치하는 것이 아닌,   
+UI에 관한 것이든 아니든 설치하겠다고 선택한 OS에 따라 extension 소스가 추가되고 그 소스를 기반으로 extension이 적용된다는 것이다. (extension 설치할 때 로컬에 설치할건지 WSL2에 설치할건지 선택하게 나온다. 다 그런건 아님)    
+    > ![image](https://user-images.githubusercontent.com/30483337/114405334-8d917880-9be1-11eb-9ab3-0e0e9e2ef47d.png)  
 로컬에 설치하는 버튼만 있음  
 ![image](https://user-images.githubusercontent.com/30483337/114405368-95e9b380-9be1-11eb-921e-26d131fb6d98.png)  
 WSL에 설치하는 버튼만 있음
+
+2. 이제 작업해야할 공간을 알았다. 내 로컬에 설치한 extension을 수정하고싶으면 해당 OS의 extension 소스파일을 찾아가면되고, 내 경우는 WSL을 사용할 때 적용시킬 수 있어야하므로 리눅스 쪽 경로를 찾아가면 된다. 
