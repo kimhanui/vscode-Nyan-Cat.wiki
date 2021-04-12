@@ -72,3 +72,7 @@ Nyan-cat의 키워드는 workbench 커스터마이징이었다.
 
 ![image](https://user-images.githubusercontent.com/30483337/114422881-9f7b1780-9bf1-11eb-8617-14227252bff8.png)  
 css 디버깅시엔 디버깅용 vscode 창 옆에 개발자 도구가 붙어서 띄워진다.
+
+![image](https://user-images.githubusercontent.com/30483337/114424234-df8eca00-9bf2-11eb-87ab-1918286adcc1.png)
+
+![image](https://user-images.githubusercontent.com/30483337/114424130-cab23680-9bf2-11eb-9f3c-01dc727f68e5.png)
