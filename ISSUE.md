@@ -19,3 +19,22 @@ The reason (maybe)is...
 
 WSL2에서 home dir   
 ![image](https://user-images.githubusercontent.com/30483337/114306044-82711680-9b15-11eb-84f0-bbd9de5a1d6b.png)
+
+## 알게된 점!!
+vscode extension의 소스 파일은 OS마다 조금씩 다른 경로에 저장되는데 WSL2를 쓰는 경우는,
+- 패널 등 UI에 관한 extension은 윈도우에, 이벤트나 로직에 관한 건 리눅스에 설치한다는 것 같아 윈도우쪽만 봤었다.
+- 그런데 Nyan cat의 경우 : 윈도우, 리눅스 둘 다에 설치돼있었다. (이게 가장 큰 수확)
+- WSL을 사용하면서 extension을 다운 받으면 아래 두 경로에 다 설치됨을 주의하면 될 것 같다.   
+    윈도우: `User/kimhanui/.vscode/extension/`, 리눅스: `~/.vscode-server/extension/`
+
+그래서 지금까지 WSL2를 쓰면서 어떠한 이벤트도 받을 수 없었던게 수정돼야 할 부분들이 윈도우쪽 extension 소스에서만 수정돼서 그랬던 것 같다.  
+
+![image](https://user-images.githubusercontent.com/30483337/114401814-3b9b2380-9bde-11eb-804b-f771279cdad0.png)  
+이 사진은 vscode 창 세개를 겹쳐서 하단의 `status bar`만 보이게 해 놓은 것인데, 아래서 부터 `윈도우 경로의 extension소스의 창`, `전자를 디버깅해서 띄운 테스트창(똑같이 윈도우 경로)` `WSL 경로의 extension소스의 창이다. 여기서 가장 위에 있는 창만 `(   ^^  )` 표시가 없는 것을 볼 수 있다. 이는 extension소스를 윈도우쪽 경로에서만 수정해서 윈도우에서 연 vscode만 반영돼보인것이다.  
+즉, 리눅스 쪽 extension 소스도 수정한다면 `(   ^^  )`을 볼 수 있다.
+
+![image](https://user-images.githubusercontent.com/30483337/114404767-faf0d980-9be0-11eb-80d4-95c715837949.png)    
+성공적으로 반영된 리눅스 쪽 vscode 창  
+
+여기서 알 수 있는 점은  패널 등 UI에 관한 extension은 윈도우에 설치하는 것이 아닌,   
+UI에 관한 것이든 아니든 설치하겠다고 선택한 OS에 따라 extension 소스가 추가되고 그 소스를 기반으로 extension이 적용된다는 것이다. (extension 설치할 때 로컬에 설치할건지 WSL2에 설치할건지 선택하게 나온다. 다 그런건 아님)
