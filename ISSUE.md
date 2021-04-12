@@ -48,8 +48,18 @@ WSL에 설치하는 버튼만 있음
 
 
 ## 다시 돌아가서
-이제 계속 의심중이었던 `htmlDirPath`를 찍어볼 수 있었다. 나온 경로는  
+이제 소스 내부에서 계속 의심중이었던 `htmlDirPath`를 찍어볼 수 있었다.    
 `const htmlDirPath = path_1.normalize(`${path_1.dirname(require.main.filename)}/vs/code/electron-browser/workbench`);`  
-`/home/kimhanui/.vscode-server/bin/08a217c4d27a02a5bcde898fd7981bda5b49391b/out/vs/code/electron-browser/workbench`이었고  
 
-뒤에에붙은ㄷ
+
+로그로 찍어보니 위 값은    
+`/home/kimhanui/.vscode-server/bin/08a217c4d27a02a5bcde898fd7981bda5b49391b/out/vs/code/electron-browser/workbench`이었고  
+뒤에 붙은 `/vs/code/electron-browser/workbench` 는 윈도우 쪽에서 vscode를 설치하면서 생긴 경로로 보이는데  
+Nyan-cat의 개발자가 이 경로에 접근하려는 이유는 뭔가 UI를 수정하기 위함이었던 것 같다.  
+
+
+어쨋든 윈도우에서 직접 접근해서 찾을 수 있는 뒤에 `/vs/code/electron-browser/workbench`가 붙는 경로의 full path는  
+`C:\Users\김하늬\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\code\electron-browser\workbench`로  
+
+
+개발자가 `${path_1.dirname(require.main.filename)}` 로 찾고자 했던 경로는 `C:\Users\김하늬\AppData\Local\Programs\Microsoft VS Code\resources\app\out` 였는데 로그로 찍어보니 뭔가 잘못 찾아가는 듯 했다.
