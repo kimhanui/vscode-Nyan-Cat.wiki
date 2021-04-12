@@ -45,3 +45,11 @@ UI에 관한 것이든 아니든 설치하겠다고 선택한 OS에 따라 exten
 WSL에 설치하는 버튼만 있음
 
 2. 이제 작업해야할 공간을 알았다. 내 로컬에 설치한 extension을 수정하고싶으면 해당 OS의 extension 소스파일을 찾아가면되고, 내 경우는 WSL을 사용할 때 적용시킬 수 있어야하므로 리눅스 쪽 경로를 찾아가면 된다. 
+
+
+## 다시 돌아가서
+이제 계속 의심중이었던 `htmlDirPath`를 찍어볼 수 있었다. 나온 경로는  
+`const htmlDirPath = path_1.normalize(`${path_1.dirname(require.main.filename)}/vs/code/electron-browser/workbench`);`  
+`/home/kimhanui/.vscode-server/bin/08a217c4d27a02a5bcde898fd7981bda5b49391b/out/vs/code/electron-browser/workbench`이었고  
+
+뒤에에붙은ㄷ
