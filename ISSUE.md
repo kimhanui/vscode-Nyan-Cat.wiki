@@ -65,3 +65,10 @@ https://stackoverflow.com/questions/19902828/why-does-enoent-mean-no-such-file-o
 ## Directly 도움되는 가이드
 Nyan-cat의 키워드는 workbench 커스터마이징이었다.  
 > vscode extending workbench: https://code.visualstudio.com/api/extension-capabilities/extending-workbench
+
+이제 명령어 호출까진 잘 작동되니 Nyan Cat이 나타나지 않는 것만 알아보면 될 것 같아 css를 담당하는 `nyan-cat.js` 파일을 중단점을 찍어 살펴봤다.   
+![image](https://user-images.githubusercontent.com/30483337/114422786-8c684780-9bf1-11eb-85c2-b1b057a14eec.png)  
+`<span>`처리돼서 아직 비어있음  
+
+![image](https://user-images.githubusercontent.com/30483337/114422881-9f7b1780-9bf1-11eb-8617-14227252bff8.png)  
+css 디버깅시엔 디버깅용 vscode 창 옆에 개발자 도구가 붙어서 띄워진다.
