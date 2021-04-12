@@ -62,3 +62,6 @@ https://stackoverflow.com/questions/19902828/why-does-enoent-mean-no-such-file-o
 ![image](https://user-images.githubusercontent.com/30483337/114301240-fb18a880-9afe-11eb-837b-8d14e108b1ba.png)
 없는 경로임. 뭔가 잘못 찾아온게 맞는 것 같다.
 
+## Directly 도움되는 가이드
+Nyan-cat의 키워드는 workbench 커스터마이징이었다.  
+> vscode extending workbench: https://code.visualstudio.com/api/extension-capabilities/extending-workbench
