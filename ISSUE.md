@@ -1,12 +1,4 @@
 
-![image](https://user-images.githubusercontent.com/30483337/114301259-1388c300-9aff-11eb-8951-9a253cfa0fa6.png)
-> ENOENT means “No such directory entry”  
-It's an abbreviation of Error NO ENTry (or Error NO ENTity), and can actually be used for more than files/directories.
-https://stackoverflow.com/questions/19902828/why-does-enoent-mean-no-such-file-or-directory
-
-![image](https://user-images.githubusercontent.com/30483337/114301240-fb18a880-9afe-11eb-837b-8d14e108b1ba.png)
-
-
 ![image](https://user-images.githubusercontent.com/30483337/114302270-403ed980-9b03-11eb-807c-1f2dfa1366a2.png)
 
 ## In my case: WSL2 
@@ -62,4 +54,11 @@ Nyan-cat의 개발자가 이 경로에 접근하려는 이유는 뭔가 UI를 �
 `C:\Users\김하늬\AppData\Local\Programs\Microsoft VS Code\resources\app\out\vs\code\electron-browser\workbench`로  
 
 
-개발자가 `${path_1.dirname(require.main.filename)}` 로 찾고자 했던 경로는 `C:\Users\김하늬\AppData\Local\Programs\Microsoft VS Code\resources\app\out` 였는데 로그로 찍어보니 뭔가 잘못 찾아가는 듯 했다.
+개발자가 `${path_1.dirname(require.main.filename)}` 로 찾고자 했던 경로는 `C:\Users\김하늬\AppData\Local\Programs\Microsoft VS Code\resources\app\out` 였는데 로그로 찍어보니 뭔가 잘못 찾아가는 듯 했다. 여기서 전에 리눅스 경로에서 디버깅할 때 만난 에러메시지를 이해할 수 있었다.   
+> ![image](https://user-images.githubusercontent.com/30483337/114301259-1388c300-9aff-11eb-8951-9a253cfa0fa6.png)   
+ENOENT means “No such directory entry”  
+It's an abbreviation of Error NO ENTry (or Error NO ENTity), and can actually be used for more than files/directories.
+https://stackoverflow.com/questions/19902828/why-does-enoent-mean-no-such-file-or-directory    
+![image](https://user-images.githubusercontent.com/30483337/114301240-fb18a880-9afe-11eb-837b-8d14e108b1ba.png)
+없는 경로임. 뭔가 잘못 찾아온게 맞는 것 같다.
+
