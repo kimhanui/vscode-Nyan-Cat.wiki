@@ -78,4 +78,5 @@ css 디버깅시엔 디버깅용 vscode 창 옆에 개발자 도구가 붙어서
 ![image](https://user-images.githubusercontent.com/30483337/114424130-cab23680-9bf2-11eb-9f3c-01dc727f68e5.png)
 
 ## Ubuntu 18.04에서 디버깅 할 때!!
-![image](https://user-images.githubusercontent.com/30483337/114495783-ab022900-9c59-11eb-9890-622ff9b03cde.png)
+![image](https://user-images.githubusercontent.com/30483337/114495783-ab022900-9c59-11eb-9890-622ff9b03cde.png)   
+> 앞에 붙는 경로는 이랬다: /usr/share/code/resources/app/out
