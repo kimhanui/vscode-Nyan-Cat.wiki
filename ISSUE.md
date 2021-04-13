@@ -67,6 +67,8 @@ Nyan-cat의 키워드는 workbench 커스터마이징이었다.
 > vscode extending workbench: https://code.visualstudio.com/api/extension-capabilities/extending-workbench
 
 이제 명령어 호출까진 잘 작동되니 Nyan Cat이 나타나지 않는 것만 알아보면 될 것 같아 css를 담당하는 `nyan-cat.js` 파일을 중단점을 찍어 살펴봤다.   
+![image](https://user-images.githubusercontent.com/30483337/114496544-23b5b500-9c5b-11eb-82ec-204f16178cb5.png)
+
 ![image](https://user-images.githubusercontent.com/30483337/114422786-8c684780-9bf1-11eb-85c2-b1b057a14eec.png)  
 `<span>`처리돼서 아직 비어있음  
 
@@ -80,3 +82,10 @@ css 디버깅시엔 디버깅용 vscode 창 옆에 개발자 도구가 붙어서
 ## Ubuntu 18.04에서 디버깅 할 때!!
 ![image](https://user-images.githubusercontent.com/30483337/114495783-ab022900-9c59-11eb-9890-622ff9b03cde.png)   
 > 앞에 붙는 경로는 이랬다: /usr/share/code/resources/app/out
+
+경로에 접근할 권한이 없다는 것 같아  
+```
+$ cd /usr/share/code/resources/app/out/
+$ sudo chown -R <user-name> <directory-name>
+```
+를 실행시켜주니 위 경고는 사라졌다.
