@@ -62,6 +62,8 @@ https://stackoverflow.com/questions/19902828/why-does-enoent-mean-no-such-file-o
 ![image](https://user-images.githubusercontent.com/30483337/114301240-fb18a880-9afe-11eb-837b-8d14e108b1ba.png)
 없는 경로임. 뭔가 잘못 찾아온게 맞는 것 같다.
 
+
+
 ## Directly 도움되는 가이드
 Nyan-cat의 키워드는 workbench 커스터마이징이었다.  
 > vscode extending workbench: https://code.visualstudio.com/api/extension-capabilities/extending-workbench
@@ -70,6 +72,28 @@ Nyan-cat의 키워드는 workbench 커스터마이징이었다.
 ![image](https://user-images.githubusercontent.com/30483337/114496544-23b5b500-9c5b-11eb-82ec-204f16178cb5.png)
 
 ![image](https://user-images.githubusercontent.com/30483337/114422786-8c684780-9bf1-11eb-85c2-b1b057a14eec.png)  
+
+`workbench.js`에서 문제 있는 부분
+```js
+// add default trustedTypes-policy for logging and to workaround
+// lib/platform limitations
+window.trustedTypes?.createPolicy('default', {
+	createHTML(value) {
+		// see https://github.com/electron/electron/issues/27211
+		// Electron webviews use a static innerHTML default value and
+		// that isn't trusted. We use a default policy to check for the
+		// exact value of that innerHTML-string and only allow that.
+		if (value === '<!DOCTYPE html><style type="text/css">:host { display: flex; }</style>') { //<--여기서 에러나는 듯 하다
+			return value;
+		}
+
+		throw new Error('UNTRUSTED html usage, default trusted types policy should NEVER be reached');
+		// console.trace('UNTRUSTED html usage, default trusted types policy should NEVER be reached');
+		// return value;
+	}
+});
+```
+
 `<span>`처리돼서 아직 비어있음  
 
 ![image](https://user-images.githubusercontent.com/30483337/114422881-9f7b1780-9bf1-11eb-8617-14227252bff8.png)  
