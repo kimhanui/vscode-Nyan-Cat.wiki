@@ -138,3 +138,6 @@ $ sudo chown -R <user-name> <directory-name>
 <script src="file:///home/kimhanui/.vscode-server/extensions/zhengrenzhe.nyan-cat-0.0.8/out/nyan-cat.js"></script>
 </html>
 ```
+
+![image](https://user-images.githubusercontent.com/30483337/114734979-b64f7480-9d7f-11eb-8fd3-60d80f74747b.png)   
+> https://code.visualstudio.com/api/references/extension-guidelines#progress-status-bar-item
