@@ -141,3 +141,9 @@ $ sudo chown -R <user-name> <directory-name>
 
 ![image](https://user-images.githubusercontent.com/30483337/114734979-b64f7480-9d7f-11eb-8fd3-60d80f74747b.png)   
 > https://code.visualstudio.com/api/references/extension-guidelines#progress-status-bar-item
+
+디버깅을 해보다가 `uncaught exception`까지 포함해보니 `.vscode-server/bin/(영문숫자조합긴이름)`내부에서 loader.js(?)를 못 찾는 것 같았다.  
+vs code server에 문제가 있는거라면 wsl에서 vs code server를 다시 다운 받아보고자 기존 `mv .vscode-server .vscode-server-old`명령어로 dir 이름을 바꿔주고 `code .`명령어로 `.vscode-server`를 새로 만들어진걸 확인하고 `.vscode-server-old`는 지웠다.   
+참고로 `.vscode-server`내부에 `extensions` 경로는 직접 만들어줘야하는 것 같다...  
+![image](https://user-images.githubusercontent.com/30483337/114805015-3526ca80-9ddd-11eb-92b3-8a42d802faae.png)
+
